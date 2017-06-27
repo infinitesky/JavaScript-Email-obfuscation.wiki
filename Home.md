@@ -1,4 +1,4 @@
-## Welcome to the JavaScript-obfuscation
+## Welcome to the JavaScript-Email/Phone Number obfuscation
 JavaScript email obfuscation produces a normal, clickable email link for personal websites. It can obscures the email address, phone OR any text from spiders. Spiders can crawl the source code of web page and harvests email address and phone numbers. This information can be  scrambled, encoded, or otherwise obfuscated using JavaScript. 
 **While very convenient for most users, it does reduce accessibility, e.g. for text-based browsers and screen readers, or for those not using a JavaScript-enabled browser.**
 
