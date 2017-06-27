@@ -6,7 +6,7 @@ Implementation and Source:
 JavaScript's trigger events can be used to obfuscate any text or element in HTML. The power of JavaScript to access and manipulate HTML DOM and change all the elements of an HTML document is really awesome. Combined with JavaScript's onclick or onmouseover events, we can toggle the visibility of text on trigger of an event.
 
 **Here is an example of onclick event to obfuscate  email text:**
-First, we can convert the email text into Hexadecimal and then it can be dynamically converted to ASCII text back using JavaScript. So, only value visible to spider crawler is Hex Value. For example, example@example.com can be converted to Hex equivalent of `6578616d706c65406578616d706c652e636f6d`. Use this Hex value in the code and covert it dynamically to ACSII.
+First, we can [convert the email to Hex](http://www.asciitohex.com/) equivalent and then it can be dynamically converted to ASCII text back using JavaScript. So, only value visible to spider crawler is Hex Value. For example, example@example.com can be converted to Hex equivalent of `6578616d706c65406578616d706c652e636f6d`. Use this Hex value in the code and covert it dynamically to ACSII.
 
 `    <p onclick="this.innerHTML = 'Email:  ' + getEmail('6578616d706c65406578616d706c652e636f6d')">
 Email: Click to display Email</p>`
@@ -34,3 +34,5 @@ Just like above, we can use intial phone number as Hex which can be dynamically 
     text.innerHTML = "Phone: Mouse Over Me"
     }
     <script>`
+
+PS: Few bots with browser automation API like WebDriver/phantom.js have ability to trigger click events and can load and extract the data from the page. This solution will not be able to protect against such bots.
